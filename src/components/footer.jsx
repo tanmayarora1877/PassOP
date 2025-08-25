@@ -8,7 +8,7 @@ const footer = () => {
           Pass
           <span className='text-green-500'>OP/&gt;</span>
           </div>
-Created By Tanmay,Vasu,Pratik,Shubham and Harshit
+Created By Tanmay Arora
     </div>
   )
 }
